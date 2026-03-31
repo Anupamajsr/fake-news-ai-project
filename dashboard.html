@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+  <h2>🧠 AI News</h2>
+  <button onclick="show('home')">Dashboard</button>
+  <button onclick="show('analyze')">Analyze News</button>
+  <button onclick="show('live')">Live News</button>
+  <button onclick="show('analytics')">Analytics</button>
+</div>
+
+<div class="main">
+
+  <div id="home" class="page active">
+    <h1>Welcome Dashboard</h1>
+  </div>
+
+  <div id="analyze" class="page">
+    <h2>Analyze News</h2>
+    <textarea id="text"></textarea><br>
+    <button onclick="analyze()">Predict</button>
+    <p id="result"></p>
+  </div>
+
+  <div id="live" class="page">
+    <h2>Live News</h2>
+    <button onclick="loadNews()">Fetch News</button>
+    <div id="news"></div>
+  </div>
+
+  <div id="analytics" class="page">
+    <h2>Analytics</h2>
+    <canvas id="chart"></canvas>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

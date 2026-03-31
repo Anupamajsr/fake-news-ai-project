@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI News</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+
+<header class="topbar">
+  <h2>📰 AI News</h2>
+
+  <div>
+    <button onclick="toggleDark()">🌙</button>
+    <button onclick="loadNews()">Refresh</button>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h3>Menu</h3>
+    <button onclick="show('news')">Home</button>
+    <button onclick="show('analyze')">AI Detector</button>
+    <button onclick="loadBookmarks()">Bookmarks</button>
+  </aside>
+
+  <!-- Main -->
+  <main>
+
+    <!-- News -->
+    <section id="news">
+      <h1>Top Headlines</h1>
+      <div id="newsGrid"></div>
+    </section>
+
+    <!-- Analyze -->
+    <section id="analyze" class="hidden">
+      <h1>Fake News Detector</h1>
+      <textarea id="text"></textarea>
+      <button onclick="analyze()">Check</button>
+      <div id="result"></div>
+    </section>
+
+    <!-- Bookmarks -->
+    <section id="bookmarkSection" class="hidden">
+      <h1>Bookmarks</h1>
+      <div id="bookmarks"></div>
+    </section>
+
+  </main>
+
+  <!-- Trending -->
+  <aside class="trending">
+    <h3>🔥 Trending</h3>
+    <div id="trending"></div>
+  </aside>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
